@@ -1,0 +1,131 @@
+/* Koulen font */
+@import url('https://fonts.googleapis.com/css2?family=Koulen&display=swap');
+/* kantumruy */
+@import url('https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Koulen&display=swap');
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    scroll-behavior: smooth;
+    background-attachment: fixed;
+}
+body{
+    background-color: white;
+    transition: 0.5s ease-in-out;
+}
+body.dark{
+
+    background: radial-gradient(80% 80%, rgba(62, 1, 1, 0.891) ,black);
+    color: white;
+    transition: 0.5s ease-in-out;
+}
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 2;
+}
+nav{
+    
+    display: flex;
+    justify-content: space-between;
+    background: linear-gradient(to top, rgb(98, 1, 1),black);
+    /* background-color: rgba(255, 0, 0, 0.752); */
+    padding: 0px 70px 0px 70px;
+    font-family: "Koulen", sans-serif;
+    box-shadow: 0px 0px 10px white;
+    padding: 10px;
+    flex-wrap: wrap;
+}
+nav a{
+    text-decoration: none;
+    color: white;
+    text-shadow: 0px 0px 10px red;
+}
+ul li{
+    list-style: none;
+    display: inline-block;
+    padding-left: 20px;
+    font-size: 1.5rem;
+}
+.logo{
+    font-size: 1.5rem;
+    padding-left: 30px;
+}
+nav button{
+    padding: 5px;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.429);
+    color: white;
+    margin-right: 30px;
+}
+button [href]{
+    text-decoration: none;
+    color: white;
+}
+a{
+    transition: 0.3s ease-in-out;
+}
+.navbar a:hover{
+    text-decoration: underline;
+    transition: 0.3s ease-in-out;
+}
+button i{
+    font-size: 1.5rem;
+}
+img{
+    width: 500px;
+    height: 500px;
+
+}
+    main {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .card{
+
+      border: 2px solid red;
+      box-shadow: 0px 0px 10px red;
+        box-shadow: 0px 0px 10px;
+        width: fit-content;
+        text-align: center;
+        font-size: 1.5rem;
+        padding: 30px;
+        margin: 10px;
+        color: white;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .card i{
+        font-size: 3rem;
+        background-color: white;
+        padding: 30px;
+    }
+footer{
+    margin-top: 20px;
+    box-shadow: 0px 0px 10px white;
+    background:linear-gradient(to bottom, rgb(44, 0, 0),rgba(0, 0, 0, 0.721)) ;
+    color: white;
+    font-family: "Kantumruy Pro", sans-serif;
+    padding: 20px;
+}
+h6{
+    padding-top: 20px;
+    text-align: center;
+}
+.footer{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+footer h3{
+    font-size: 20px;
+}
+footer a{
+    color: white;
+    text-decoration: none;
+}
+footer a:hover{
+    text-decoration: underline;
+}
